@@ -41,13 +41,21 @@ st.markdown("""
     
     /* Title styling */
     h1 {
-        color: #1e3a8a;
-        text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        color: white !important;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+        font-weight: 700;
     }
     
     /* Subheader styling */
     h3 {
-        color: #1e40af;
+        color: white !important;
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+    
+    /* Paragraph text styling */
+    .main p {
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
     }
     
     /* Button styling */
